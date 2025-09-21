@@ -1,0 +1,11 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+    .outside{ display:grid; grid-template-columns: 50% 50% ;grid-template-rows: 50% 50%; }
+    .inside{background-color: #222222; height: 40px; color: white; text-align:left; padding: 10px; }
+   
+        @media (max-width: 768px) {
+        .outside{display:grid; grid-template-rows:repeat(4, 1fr); grid-template-columns:1fr;  }
+        .inside{background-color: #222222; height: 80px; color: white; text-align:left; padding: 30px; } } 
